@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sign in | Motorcheck</title><link rel="stylesheet" href="market.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="studio.css"><script defer src="access.js"></script></head>
+<body><main class="entry"><section class="entry-photo" aria-label="Motorcheck showroom"><a href="/" class="wordmark">Motorcheck</a><div><h1>Your next car<br>starts here.</h1></div></section>
+<section class="entry-panel"><a class="browse" href="/">← Browse cars as a guest</a>
+<nav class="role-picker" aria-label="Account type"><a data-role="customer" href="?role=customer">Customer</a><a data-role="dealer" href="?role=dealer">Showroom dealer</a></nav>
+<h2>Sign in</h2><p id="hint"></p>
+<form><label id="name-label" hidden>Full name<input name="name" autocomplete="name" maxlength="80"></label>
+<label><span id="identifier">Email, mobile number or username</span><input name="email" autocomplete="username" autocapitalize="none" maxlength="254" required></label><div id="registration" hidden><label>Username<input name="handle" pattern="[a-z][a-z0-9_]{2,29}" placeholder="e.g. srujan_01"><small>3–30 lowercase letters, numbers or underscores. Start with a letter.</small></label><label>Indian mobile number (optional)<input type="tel" name="phone" autocomplete="tel" placeholder="+91"></label></div>
+<label for="password" id="password-label">Password</label><div class="password-box"><input id="password" type="password" name="password" autocomplete="current-password" maxlength="256" required><button type="button" id="reveal" aria-label="Show password">Show</button></div>
+<button type="button" id="forgot">Forgot password?</button>
+<label id="extra-label" hidden><span></span><input name="extra" autocomplete="off" aria-describedby="extra-help"><small id="extra-help"></small></label>
+<button class="primary">Sign in</button><div role="status" tabindex="-1"></div></form>
+<button id="google" type="button">Continue with Google</button><small id="google-info"></small><button id="switch">Create an account</button></section></main></body></html>

@@ -1,0 +1,44 @@
+body {background:#f6f7f9;color:#102c4b;font-family:"Segoe UI",Arial,sans-serif}
+.site-nav {box-sizing:border-box;background:white;color:#102c4b;width:100%;max-width:none;padding:16px max(4%,calc((100% - 1250px)/2));margin:0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;border:0}
+body > .site-nav {border-top:4px solid #ff792b;border-bottom:1px solid #dbe2eb}
+.site-nav div {display:flex;flex-wrap:wrap;gap:18px;align-items:center}
+.site-nav a {font:inherit;text-decoration:none}
+.site-nav a:hover,#listing-context a:hover {text-decoration:underline}
+.site-nav .brand {font:italic 900 27px/1.5 "Segoe UI",sans-serif;letter-spacing:-1.8px}
+.brand span {color:#e1620e}
+@media screen {
+body > .site-nav + main {max-width:1250px;width:92%;padding:26px 0}
+main > header,.intro,#report .hero,#contact,.market-strip {background:#112f52}
+.intro {background:linear-gradient(125deg,#082746,#144875)}
+.intro h1,.garage-title h2,#contact h2,#dossier-title,.auth-panel h1 {font:750 clamp(32px,4vw,60px)/1.04 "Segoe UI",Arial,sans-serif;letter-spacing:-.055em}
+.garage-title h2 {font-size:clamp(26px,3vw,38px)}
+.field-button,.action,.action:hover {background:#ff8438;color:#162c40;border-radius:7px}
+.car-tile,.car-tile[aria-pressed=true],aside,details,#report article:not(.hero) {background-color:white;color:#102c4b;border-color:#dce3eb;border-radius:16px}
+.car-tile[aria-pressed=true] {box-shadow:0 0 0 2px #e1620e}
+#listing-context a {display:inline-block;color:#315680;margin-bottom:12px}
+}
+@media(max-width:730px){.site-nav div{gap:12px;font-size:14px}}
+body {min-height:100vh;background:radial-gradient(ellipse at 95% 10%,#cfe2f5 0,transparent 45%),radial-gradient(ellipse at 2% 72%,#e0e8ee 0,transparent 46%),#f5f7fb;background-attachment:fixed}
+body>header {background:#fff;border-top:4px solid #ed792f}
+.card,.panel {box-shadow:0 6px 25px #102c4b09}
+.logout,#switch {background:transparent;border:1px solid #c2ced9;border-radius:8px;padding:7px 13px}
+.entry {width:min(1000px,92%);margin:8vh auto;display:grid;grid-template-columns:1.05fr 1fr;padding:0;background:white;border-radius:24px;overflow:hidden;box-shadow:0 20px 80px #0b2e5024}
+.entry-photo {display:flex;flex-direction:column;justify-content:space-between;min-height:520px;padding:32px;color:white;background:linear-gradient(0deg,#06213ef5,transparent 85%),url(assets/creta.jpg) center/cover}
+.entry-photo small,.report-top small {color:#ffbb89}
+.wordmark {font-size:26px;font-weight:900;font-style:italic}
+.entry-panel {padding:clamp(24px,4vw,54px);align-self:center}
+.entry h2,.ownership>h2 {font-size:32px;letter-spacing:-.045em;margin:0}
+.entry label,.tools-grid label,.report-picker {display:grid;gap:4px;margin:12px 0;font-weight:600}
+.entry [hidden]{display:none}
+.entry input,.tools-grid input {width:100%}
+.entry .primary {width:100%;margin-top:10px}
+.report-top {background:linear-gradient(115deg,#082541,#164d78);color:white;display:grid;grid-template-columns:1.1fr 1fr;border-radius:20px;overflow:hidden}
+.report-top div {align-self:center;padding:clamp(24px,4vw,54px)}
+.report-top img {width:100%;height:100%;max-height:330px;object-fit:cover}
+.report-picker {max-width:440px;margin:24px 0}
+.tools-grid,.risk {display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ownership {margin:24px 0}
+.risk {margin-top:12px;align-items:center}
+.risk h2 {font-size:40px;margin:0}.risk meter {width:min(230px,100%)}
+.tools-grid output {display:block;padding:12px 15px;background:#eaf2fb;color:#133d66;font-size:22px;font-weight:750;border-radius:8px;margin:16px 0 8px}
+@media(max-width:720px){.entry,.tools-grid,.report-top,.risk{grid-template-columns:1fr}.entry{margin:20px auto}.entry-photo{min-height:185px;padding:20px}.entry-photo h1{margin:12px 0}.report-top img{height:185px}}
